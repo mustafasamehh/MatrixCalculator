@@ -44,5 +44,3 @@ Enter A with rows `4, 1` and `2, 3`. For AX = B, enter B with entries `5, 5`.
 | Eigenvalues | 2, 5 |
 | Eigenvectors | [-1/2, 1] for 2; [1, 1] for 5 (or equivalent nonzero multiples) |
 | Modal Matrix | [[-1/2, 1], [1, 1]] (column order/scaling may vary) |
-
-Try a singular matrix such as `[[1,2],[2,4]]` for Inverse, or `[[1,1],[0,1]]` for Modal Matrix to see the corresponding validation message.
